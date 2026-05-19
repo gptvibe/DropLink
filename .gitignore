@@ -1,0 +1,10 @@
+bin/
+obj/
+artifacts/
+DropLink.Tests/bin/
+DropLink.Tests/obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/

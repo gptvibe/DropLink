@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "DropLink (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "DropLink (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
